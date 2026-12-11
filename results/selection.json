@@ -1,0 +1,14 @@
+{
+  "ga": {
+    "batch": 20,
+    "activation": "relu",
+    "fitness": 0.9430192696608286,
+    "epochs": 75
+  },
+  "bo": {
+    "batch": 59,
+    "activation": "relu",
+    "fitness": 0.9423502699839144,
+    "epochs": 67
+  }
+}

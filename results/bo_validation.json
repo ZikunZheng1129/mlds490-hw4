@@ -1,0 +1,61 @@
+{
+  "budget": 18,
+  "initial_points": 6,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "landscapes": [
+    {
+      "true_batch": 16,
+      "true_activation": "relu",
+      "true_peak": 0.96,
+      "exact_hits": 12,
+      "correct_activation": 12,
+      "min_unique_trials": 18,
+      "bo_mean_regret": 0.0,
+      "random_mean_regret": 0.024850383756062123,
+      "bo_median_regret": 0.0,
+      "bo_wins": 11,
+      "ties": 1
+    },
+    {
+      "true_batch": 143,
+      "true_activation": "sigmoid",
+      "true_peak": 0.96,
+      "exact_hits": 11,
+      "correct_activation": 12,
+      "min_unique_trials": 18,
+      "bo_mean_regret": 2.5134161659806642e-05,
+      "random_mean_regret": 0.014482516371008882,
+      "bo_median_regret": 0.0,
+      "bo_wins": 12,
+      "ties": 0
+    },
+    {
+      "true_batch": 1024,
+      "true_activation": "tanh",
+      "true_peak": 0.96,
+      "exact_hits": 12,
+      "correct_activation": 12,
+      "min_unique_trials": 18,
+      "bo_mean_regret": 0.0,
+      "random_mean_regret": 0.029413305474850725,
+      "bo_median_regret": 0.0,
+      "bo_wins": 12,
+      "ties": 0
+    }
+  ],
+  "flat_unique_trials": 18,
+  "flat_score_range": 0.0
+}

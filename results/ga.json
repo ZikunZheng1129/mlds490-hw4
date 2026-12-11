@@ -1,0 +1,585 @@
+{
+  "winner": {
+    "batch": 20,
+    "activation": "relu",
+    "fitness": 0.9430192696608286
+  },
+  "generations": [
+    {
+      "generation": 1,
+      "mean_fitness": 0.9183076207529126,
+      "best_fitness": 0.9424819233721482,
+      "population": [
+        {
+          "id": 0,
+          "batch": 16,
+          "activation": "relu",
+          "fitness": 0.9389451428038333,
+          "birth": 1,
+          "age": 0
+        },
+        {
+          "id": 1,
+          "batch": 1024,
+          "activation": "tanh",
+          "fitness": 0.8888458152943496,
+          "birth": 1,
+          "age": 0
+        },
+        {
+          "id": 2,
+          "batch": 679,
+          "activation": "tanh",
+          "fitness": 0.9006546060598553,
+          "birth": 1,
+          "age": 0
+        },
+        {
+          "id": 3,
+          "batch": 115,
+          "activation": "relu",
+          "fitness": 0.9424819233721482,
+          "birth": 1,
+          "age": 0
+        },
+        {
+          "id": 4,
+          "batch": 115,
+          "activation": "sigmoid",
+          "fitness": 0.9235986360815478,
+          "birth": 1,
+          "age": 0
+        },
+        {
+          "id": 5,
+          "batch": 163,
+          "activation": "sigmoid",
+          "fitness": 0.9190336186743912,
+          "birth": 1,
+          "age": 0
+        },
+        {
+          "id": 6,
+          "batch": 560,
+          "activation": "relu",
+          "fitness": 0.9294036265303524,
+          "birth": 1,
+          "age": 0
+        },
+        {
+          "id": 7,
+          "batch": 343,
+          "activation": "sigmoid",
+          "fitness": 0.9034975972068235,
+          "birth": 1,
+          "age": 0
+        }
+      ]
+    },
+    {
+      "generation": 2,
+      "mean_fitness": 0.9249015742242168,
+      "best_fitness": 0.9414803824943666,
+      "population": [
+        {
+          "id": 4,
+          "batch": 115,
+          "activation": "sigmoid",
+          "fitness": 0.9235986360815478,
+          "birth": 1,
+          "age": 1
+        },
+        {
+          "id": 5,
+          "batch": 163,
+          "activation": "sigmoid",
+          "fitness": 0.9190336186743912,
+          "birth": 1,
+          "age": 1
+        },
+        {
+          "id": 6,
+          "batch": 560,
+          "activation": "relu",
+          "fitness": 0.9294036265303524,
+          "birth": 1,
+          "age": 1
+        },
+        {
+          "id": 7,
+          "batch": 343,
+          "activation": "sigmoid",
+          "fitness": 0.9034975972068235,
+          "birth": 1,
+          "age": 1
+        },
+        {
+          "id": 8,
+          "batch": 20,
+          "activation": "sigmoid",
+          "fitness": 0.9398545668381658,
+          "birth": 2,
+          "age": 0
+        },
+        {
+          "id": 9,
+          "batch": 208,
+          "activation": "sigmoid",
+          "fitness": 0.9018717324977775,
+          "birth": 2,
+          "age": 0
+        },
+        {
+          "id": 10,
+          "batch": 16,
+          "activation": "sigmoid",
+          "fitness": 0.9414803824943666,
+          "birth": 2,
+          "age": 0
+        },
+        {
+          "id": 11,
+          "batch": 163,
+          "activation": "relu",
+          "fitness": 0.9404724334703097,
+          "birth": 2,
+          "age": 0
+        }
+      ]
+    },
+    {
+      "generation": 3,
+      "mean_fitness": 0.924206192685309,
+      "best_fitness": 0.9430192696608286,
+      "population": [
+        {
+          "id": 8,
+          "batch": 20,
+          "activation": "sigmoid",
+          "fitness": 0.9398545668381658,
+          "birth": 2,
+          "age": 1
+        },
+        {
+          "id": 9,
+          "batch": 208,
+          "activation": "sigmoid",
+          "fitness": 0.9018717324977775,
+          "birth": 2,
+          "age": 1
+        },
+        {
+          "id": 10,
+          "batch": 16,
+          "activation": "sigmoid",
+          "fitness": 0.9414803824943666,
+          "birth": 2,
+          "age": 1
+        },
+        {
+          "id": 11,
+          "batch": 163,
+          "activation": "relu",
+          "fitness": 0.9404724334703097,
+          "birth": 2,
+          "age": 1
+        },
+        {
+          "id": 12,
+          "batch": 560,
+          "activation": "sigmoid",
+          "fitness": 0.8550656066185232,
+          "birth": 3,
+          "age": 0
+        },
+        {
+          "id": 13,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 3,
+          "age": 0
+        },
+        {
+          "id": 14,
+          "batch": 115,
+          "activation": "relu",
+          "fitness": 0.9424819233721482,
+          "birth": 3,
+          "age": 0
+        },
+        {
+          "id": 15,
+          "batch": 560,
+          "activation": "relu",
+          "fitness": 0.9294036265303524,
+          "birth": 3,
+          "age": 0
+        }
+      ]
+    },
+    {
+      "generation": 4,
+      "mean_fitness": 0.9277217999492453,
+      "best_fitness": 0.9430192696608286,
+      "population": [
+        {
+          "id": 12,
+          "batch": 560,
+          "activation": "sigmoid",
+          "fitness": 0.8550656066185232,
+          "birth": 3,
+          "age": 1
+        },
+        {
+          "id": 13,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 3,
+          "age": 1
+        },
+        {
+          "id": 14,
+          "batch": 115,
+          "activation": "relu",
+          "fitness": 0.9424819233721482,
+          "birth": 3,
+          "age": 1
+        },
+        {
+          "id": 15,
+          "batch": 560,
+          "activation": "relu",
+          "fitness": 0.9294036265303524,
+          "birth": 3,
+          "age": 1
+        },
+        {
+          "id": 16,
+          "batch": 20,
+          "activation": "tanh",
+          "fitness": 0.9380989697140075,
+          "birth": 4,
+          "age": 0
+        },
+        {
+          "id": 17,
+          "batch": 560,
+          "activation": "relu",
+          "fitness": 0.9294036265303524,
+          "birth": 4,
+          "age": 0
+        },
+        {
+          "id": 18,
+          "batch": 25,
+          "activation": "relu",
+          "fitness": 0.9412821075069221,
+          "birth": 4,
+          "age": 0
+        },
+        {
+          "id": 19,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 4,
+          "age": 0
+        }
+      ]
+    },
+    {
+      "generation": 5,
+      "mean_fitness": 0.9404851315069281,
+      "best_fitness": 0.9430192696608286,
+      "population": [
+        {
+          "id": 16,
+          "batch": 20,
+          "activation": "tanh",
+          "fitness": 0.9380989697140075,
+          "birth": 4,
+          "age": 1
+        },
+        {
+          "id": 17,
+          "batch": 560,
+          "activation": "relu",
+          "fitness": 0.9294036265303524,
+          "birth": 4,
+          "age": 1
+        },
+        {
+          "id": 18,
+          "batch": 25,
+          "activation": "relu",
+          "fitness": 0.9412821075069221,
+          "birth": 4,
+          "age": 1
+        },
+        {
+          "id": 19,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 4,
+          "age": 1
+        },
+        {
+          "id": 20,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 5,
+          "age": 0
+        },
+        {
+          "id": 21,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 5,
+          "age": 0
+        },
+        {
+          "id": 22,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 5,
+          "age": 0
+        },
+        {
+          "id": 23,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 5,
+          "age": 0
+        }
+      ]
+    },
+    {
+      "generation": 6,
+      "mean_fitness": 0.94230898544065,
+      "best_fitness": 0.9430192696608286,
+      "population": [
+        {
+          "id": 20,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 5,
+          "age": 1
+        },
+        {
+          "id": 21,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 5,
+          "age": 1
+        },
+        {
+          "id": 22,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 5,
+          "age": 1
+        },
+        {
+          "id": 23,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 5,
+          "age": 1
+        },
+        {
+          "id": 24,
+          "batch": 23,
+          "activation": "relu",
+          "fitness": 0.9422572958462212,
+          "birth": 6,
+          "age": 0
+        },
+        {
+          "id": 25,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 6,
+          "age": 0
+        },
+        {
+          "id": 26,
+          "batch": 20,
+          "activation": "tanh",
+          "fitness": 0.9380989697140075,
+          "birth": 6,
+          "age": 0
+        },
+        {
+          "id": 27,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 6,
+          "age": 0
+        }
+      ]
+    },
+    {
+      "generation": 7,
+      "mean_fitness": 0.9420188234787623,
+      "best_fitness": 0.9430192696608286,
+      "population": [
+        {
+          "id": 24,
+          "batch": 23,
+          "activation": "relu",
+          "fitness": 0.9422572958462212,
+          "birth": 6,
+          "age": 1
+        },
+        {
+          "id": 25,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 6,
+          "age": 1
+        },
+        {
+          "id": 26,
+          "batch": 20,
+          "activation": "tanh",
+          "fitness": 0.9380989697140075,
+          "birth": 6,
+          "age": 1
+        },
+        {
+          "id": 27,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 6,
+          "age": 1
+        },
+        {
+          "id": 28,
+          "batch": 73,
+          "activation": "relu",
+          "fitness": 0.9406979739657263,
+          "birth": 7,
+          "age": 0
+        },
+        {
+          "id": 29,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 7,
+          "age": 0
+        },
+        {
+          "id": 30,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 7,
+          "age": 0
+        },
+        {
+          "id": 31,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 7,
+          "age": 0
+        }
+      ]
+    },
+    {
+      "generation": 8,
+      "mean_fitness": 0.9414990327122356,
+      "best_fitness": 0.9430192696608286,
+      "population": [
+        {
+          "id": 28,
+          "batch": 73,
+          "activation": "relu",
+          "fitness": 0.9406979739657263,
+          "birth": 7,
+          "age": 1
+        },
+        {
+          "id": 29,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 7,
+          "age": 1
+        },
+        {
+          "id": 30,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 7,
+          "age": 1
+        },
+        {
+          "id": 31,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 7,
+          "age": 1
+        },
+        {
+          "id": 32,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 8,
+          "age": 0
+        },
+        {
+          "id": 33,
+          "batch": 20,
+          "activation": "relu",
+          "fitness": 0.9430192696608286,
+          "birth": 8,
+          "age": 0
+        },
+        {
+          "id": 34,
+          "batch": 20,
+          "activation": "tanh",
+          "fitness": 0.9380989697140075,
+          "birth": 8,
+          "age": 0
+        },
+        {
+          "id": 35,
+          "batch": 20,
+          "activation": "tanh",
+          "fitness": 0.9380989697140075,
+          "birth": 8,
+          "age": 0
+        }
+      ]
+    }
+  ],
+  "unique_evaluations": 18,
+  "settings": {
+    "seed": 490,
+    "population_size": 8,
+    "generations": 8,
+    "offspring_count": 4,
+    "mutation_rate": 0.3
+  }
+}

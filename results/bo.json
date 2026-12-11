@@ -1,0 +1,193 @@
+{
+  "seed": 490,
+  "budget": 18,
+  "initial_points": 6,
+  "kappa": 2.0,
+  "progress": [
+    {
+      "trial": 1,
+      "phase": "initial",
+      "batch": 644,
+      "activation": "sigmoid",
+      "fitness": 0.8518083396865362,
+      "best_so_far": 0.8518083396865362,
+      "predicted_mean": null,
+      "predicted_sd": null
+    },
+    {
+      "trial": 2,
+      "phase": "initial",
+      "batch": 36,
+      "activation": "sigmoid",
+      "fitness": 0.933347685213544,
+      "best_so_far": 0.933347685213544,
+      "predicted_mean": null,
+      "predicted_sd": null
+    },
+    {
+      "trial": 3,
+      "phase": "initial",
+      "batch": 182,
+      "activation": "tanh",
+      "fitness": 0.930736275262458,
+      "best_so_far": 0.933347685213544,
+      "predicted_mean": null,
+      "predicted_sd": null
+    },
+    {
+      "trial": 4,
+      "phase": "initial",
+      "batch": 108,
+      "activation": "relu",
+      "fitness": 0.9412910917594013,
+      "best_so_far": 0.9412910917594013,
+      "predicted_mean": null,
+      "predicted_sd": null
+    },
+    {
+      "trial": 5,
+      "phase": "initial",
+      "batch": 503,
+      "activation": "tanh",
+      "fitness": 0.9040099515618201,
+      "best_so_far": 0.9412910917594013,
+      "predicted_mean": null,
+      "predicted_sd": null
+    },
+    {
+      "trial": 6,
+      "phase": "initial",
+      "batch": 29,
+      "activation": "relu",
+      "fitness": 0.9392998409473592,
+      "best_so_far": 0.9412910917594013,
+      "predicted_mean": null,
+      "predicted_sd": null
+    },
+    {
+      "trial": 7,
+      "phase": "UCB",
+      "batch": 19,
+      "activation": "tanh",
+      "fitness": 0.9401183054749727,
+      "best_so_far": 0.9412910917594013,
+      "predicted_mean": 0.9282213985933613,
+      "predicted_sd": 0.029095770855715842
+    },
+    {
+      "trial": 8,
+      "phase": "UCB",
+      "batch": 1024,
+      "activation": "relu",
+      "fitness": 0.9240887706426358,
+      "best_so_far": 0.9412910917594013,
+      "predicted_mean": 0.9256501090700266,
+      "predicted_sd": 0.028104046953197393
+    },
+    {
+      "trial": 9,
+      "phase": "UCB",
+      "batch": 55,
+      "activation": "tanh",
+      "fitness": 0.9384370649579274,
+      "best_so_far": 0.9412910917594013,
+      "predicted_mean": 0.9429152972413594,
+      "predicted_sd": 0.012540145344529503
+    },
+    {
+      "trial": 10,
+      "phase": "UCB",
+      "batch": 16,
+      "activation": "sigmoid",
+      "fitness": 0.9414803824943666,
+      "best_so_far": 0.9414803824943666,
+      "predicted_mean": 0.9371417947968584,
+      "predicted_sd": 0.014871463655726634
+    },
+    {
+      "trial": 11,
+      "phase": "UCB",
+      "batch": 278,
+      "activation": "relu",
+      "fitness": 0.9387329495246008,
+      "best_so_far": 0.9414803824943666,
+      "predicted_mean": 0.9343534968948045,
+      "predicted_sd": 0.01141893355025948
+    },
+    {
+      "trial": 12,
+      "phase": "UCB",
+      "batch": 16,
+      "activation": "relu",
+      "fitness": 0.9389451428038333,
+      "best_so_far": 0.9414803824943666,
+      "predicted_mean": 0.9368798085965817,
+      "predicted_sd": 0.009515661790033297
+    },
+    {
+      "trial": 13,
+      "phase": "UCB",
+      "batch": 59,
+      "activation": "relu",
+      "fitness": 0.9423502699839144,
+      "best_so_far": 0.9423502699839144,
+      "predicted_mean": 0.9401799918409508,
+      "predicted_sd": 0.003887663919592171
+    },
+    {
+      "trial": 14,
+      "phase": "UCB",
+      "batch": 30,
+      "activation": "tanh",
+      "fitness": 0.9395964651204389,
+      "best_so_far": 0.9423502699839144,
+      "predicted_mean": 0.9393594147356326,
+      "predicted_sd": 0.0033445520352633385
+    },
+    {
+      "trial": 15,
+      "phase": "UCB",
+      "batch": 173,
+      "activation": "relu",
+      "fitness": 0.9411517809063236,
+      "best_so_far": 0.9423502699839144,
+      "predicted_mean": 0.9403608121497088,
+      "predicted_sd": 0.0021101334547533974
+    },
+    {
+      "trial": 16,
+      "phase": "UCB",
+      "batch": 21,
+      "activation": "sigmoid",
+      "fitness": 0.9388491175701723,
+      "best_so_far": 0.9423502699839144,
+      "predicted_mean": 0.9400239878137762,
+      "predicted_sd": 0.002013972569836858
+    },
+    {
+      "trial": 17,
+      "phase": "UCB",
+      "batch": 74,
+      "activation": "relu",
+      "fitness": 0.9395629745333391,
+      "best_so_far": 0.9423502699839144,
+      "predicted_mean": 0.9421472187197297,
+      "predicted_sd": 0.0006902467881614483
+    },
+    {
+      "trial": 18,
+      "phase": "UCB",
+      "batch": 45,
+      "activation": "relu",
+      "fitness": 0.9416579585474112,
+      "best_so_far": 0.9423502699839144,
+      "predicted_mean": 0.943912053958822,
+      "predicted_sd": 0.0006907626135252772
+    }
+  ],
+  "winner": {
+    "batch": 59,
+    "activation": "relu",
+    "fitness": 0.9423502699839144
+  }
+}

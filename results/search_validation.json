@@ -1,0 +1,2424 @@
+{
+  "budget": 18,
+  "bo_random_shared_start": 6,
+  "training_seed": 490,
+  "split_seed": 490,
+  "runs": [
+    {
+      "seed": 0,
+      "methods": {
+        "ga": {
+          "trials": [
+            {
+              "batch": 16,
+              "activation": "relu",
+              "fitness": 0.9389451428038333
+            },
+            {
+              "batch": 1024,
+              "activation": "relu",
+              "fitness": 0.9240887706426358
+            },
+            {
+              "batch": 536,
+              "activation": "tanh",
+              "fitness": 0.9206338879340905
+            },
+            {
+              "batch": 374,
+              "activation": "sigmoid",
+              "fitness": 0.8883013163236072
+            },
+            {
+              "batch": 92,
+              "activation": "sigmoid",
+              "fitness": 0.9327462081091118
+            },
+            {
+              "batch": 47,
+              "activation": "tanh",
+              "fitness": 0.9374577649350249
+            },
+            {
+              "batch": 134,
+              "activation": "relu",
+              "fitness": 0.9402087606293248
+            },
+            {
+              "batch": 86,
+              "activation": "sigmoid",
+              "fitness": 0.9338777665258181
+            },
+            {
+              "batch": 536,
+              "activation": "relu",
+              "fitness": 0.928035996102501
+            },
+            {
+              "batch": 58,
+              "activation": "tanh",
+              "fitness": 0.9381800823973343
+            },
+            {
+              "batch": 47,
+              "activation": "sigmoid",
+              "fitness": 0.9353265472827234
+            },
+            {
+              "batch": 86,
+              "activation": "tanh",
+              "fitness": 0.9382227184526227
+            },
+            {
+              "batch": 24,
+              "activation": "tanh",
+              "fitness": 0.9388825201704432
+            },
+            {
+              "batch": 452,
+              "activation": "sigmoid",
+              "fitness": 0.8705520984022511
+            },
+            {
+              "batch": 24,
+              "activation": "sigmoid",
+              "fitness": 0.9393311107762459
+            },
+            {
+              "batch": 92,
+              "activation": "tanh",
+              "fitness": 0.9371285630213141
+            },
+            {
+              "batch": 487,
+              "activation": "sigmoid",
+              "fitness": 0.8683450135303692
+            },
+            {
+              "batch": 745,
+              "activation": "sigmoid",
+              "fitness": 0.8524620761759687
+            }
+          ],
+          "winner": {
+            "batch": 24,
+            "activation": "sigmoid",
+            "fitness": 0.9393311107762459
+          }
+        },
+        "bo": {
+          "trials": [
+            {
+              "batch": 225,
+              "activation": "tanh",
+              "fitness": 0.9300741658199903
+            },
+            {
+              "batch": 120,
+              "activation": "sigmoid",
+              "fitness": 0.9331958316412845
+            },
+            {
+              "batch": 780,
+              "activation": "relu",
+              "fitness": 0.9141057271936068
+            },
+            {
+              "batch": 424,
+              "activation": "tanh",
+              "fitness": 0.927384172585081
+            },
+            {
+              "batch": 23,
+              "activation": "relu",
+              "fitness": 0.9422572958462212
+            },
+            {
+              "batch": 61,
+              "activation": "sigmoid",
+              "fitness": 0.9343628481231757
+            },
+            {
+              "batch": 16,
+              "activation": "tanh",
+              "fitness": 0.9407806045182528
+            },
+            {
+              "batch": 16,
+              "activation": "relu",
+              "fitness": 0.9389451428038333
+            },
+            {
+              "batch": 60,
+              "activation": "relu",
+              "fitness": 0.9424272137697598
+            },
+            {
+              "batch": 1024,
+              "activation": "sigmoid",
+              "fitness": 0.85238873400196
+            },
+            {
+              "batch": 48,
+              "activation": "tanh",
+              "fitness": 0.937813038978233
+            },
+            {
+              "batch": 16,
+              "activation": "sigmoid",
+              "fitness": 0.9414803824943666
+            },
+            {
+              "batch": 158,
+              "activation": "relu",
+              "fitness": 0.93829217484387
+            },
+            {
+              "batch": 1024,
+              "activation": "tanh",
+              "fitness": 0.8888458152943496
+            },
+            {
+              "batch": 26,
+              "activation": "tanh",
+              "fitness": 0.9399438986204869
+            },
+            {
+              "batch": 38,
+              "activation": "relu",
+              "fitness": 0.9413862546327673
+            },
+            {
+              "batch": 95,
+              "activation": "relu",
+              "fitness": 0.9422541378214973
+            },
+            {
+              "batch": 25,
+              "activation": "sigmoid",
+              "fitness": 0.9375184349138941
+            }
+          ],
+          "winner": {
+            "batch": 60,
+            "activation": "relu",
+            "fitness": 0.9424272137697598
+          }
+        },
+        "random": {
+          "trials": [
+            {
+              "batch": 225,
+              "activation": "tanh",
+              "fitness": 0.9300741658199903
+            },
+            {
+              "batch": 120,
+              "activation": "sigmoid",
+              "fitness": 0.9331958316412845
+            },
+            {
+              "batch": 780,
+              "activation": "relu",
+              "fitness": 0.9141057271936068
+            },
+            {
+              "batch": 424,
+              "activation": "tanh",
+              "fitness": 0.927384172585081
+            },
+            {
+              "batch": 23,
+              "activation": "relu",
+              "fitness": 0.9422572958462212
+            },
+            {
+              "batch": 61,
+              "activation": "sigmoid",
+              "fitness": 0.9343628481231757
+            },
+            {
+              "batch": 67,
+              "activation": "relu",
+              "fitness": 0.9428777074626771
+            },
+            {
+              "batch": 24,
+              "activation": "tanh",
+              "fitness": 0.9388825201704432
+            },
+            {
+              "batch": 54,
+              "activation": "tanh",
+              "fitness": 0.9383385298086843
+            },
+            {
+              "batch": 40,
+              "activation": "tanh",
+              "fitness": 0.9379670329253663
+            },
+            {
+              "batch": 268,
+              "activation": "tanh",
+              "fitness": 0.9306337594215635
+            },
+            {
+              "batch": 27,
+              "activation": "relu",
+              "fitness": 0.937561682886616
+            },
+            {
+              "batch": 77,
+              "activation": "tanh",
+              "fitness": 0.9376829809888371
+            },
+            {
+              "batch": 32,
+              "activation": "sigmoid",
+              "fitness": 0.9365294041873804
+            },
+            {
+              "batch": 24,
+              "activation": "relu",
+              "fitness": 0.9429369179954149
+            },
+            {
+              "batch": 48,
+              "activation": "relu",
+              "fitness": 0.9421820163848522
+            },
+            {
+              "batch": 242,
+              "activation": "tanh",
+              "fitness": 0.9306289400226287
+            },
+            {
+              "batch": 783,
+              "activation": "relu",
+              "fitness": 0.9145156000978456
+            }
+          ],
+          "winner": {
+            "batch": 24,
+            "activation": "relu",
+            "fitness": 0.9429369179954149
+          }
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "methods": {
+        "ga": {
+          "trials": [
+            {
+              "batch": 16,
+              "activation": "tanh",
+              "fitness": 0.9407806045182528
+            },
+            {
+              "batch": 1024,
+              "activation": "tanh",
+              "fitness": 0.8888458152943496
+            },
+            {
+              "batch": 28,
+              "activation": "sigmoid",
+              "fitness": 0.9370675477198376
+            },
+            {
+              "batch": 543,
+              "activation": "relu",
+              "fitness": 0.9264236336522608
+            },
+            {
+              "batch": 383,
+              "activation": "relu",
+              "fitness": 0.9359796716265183
+            },
+            {
+              "batch": 46,
+              "activation": "sigmoid",
+              "fitness": 0.9345021578494206
+            },
+            {
+              "batch": 126,
+              "activation": "sigmoid",
+              "fitness": 0.9334121921009851
+            },
+            {
+              "batch": 104,
+              "activation": "relu",
+              "fitness": 0.9386573632617058
+            },
+            {
+              "batch": 543,
+              "activation": "tanh",
+              "fitness": 0.917333739491703
+            },
+            {
+              "batch": 126,
+              "activation": "relu",
+              "fitness": 0.9392703511794158
+            },
+            {
+              "batch": 1024,
+              "activation": "relu",
+              "fitness": 0.9240887706426358
+            },
+            {
+              "batch": 238,
+              "activation": "tanh",
+              "fitness": 0.9305564425140073
+            },
+            {
+              "batch": 383,
+              "activation": "tanh",
+              "fitness": 0.9279684982593027
+            },
+            {
+              "batch": 238,
+              "activation": "relu",
+              "fitness": 0.9360033928200489
+            },
+            {
+              "batch": 126,
+              "activation": "tanh",
+              "fitness": 0.9334851686551939
+            },
+            {
+              "batch": 407,
+              "activation": "tanh",
+              "fitness": 0.9200116045650747
+            },
+            {
+              "batch": 58,
+              "activation": "tanh",
+              "fitness": 0.9381800823973343
+            },
+            {
+              "batch": 151,
+              "activation": "tanh",
+              "fitness": 0.9388032789036209
+            }
+          ],
+          "winner": {
+            "batch": 151,
+            "activation": "tanh",
+            "fitness": 0.9388032789036209
+          }
+        },
+        "bo": {
+          "trials": [
+            {
+              "batch": 318,
+              "activation": "sigmoid",
+              "fitness": 0.883859447794711
+            },
+            {
+              "batch": 21,
+              "activation": "relu",
+              "fitness": 0.9402616067025275
+            },
+            {
+              "batch": 114,
+              "activation": "relu",
+              "fitness": 0.9395688110266462
+            },
+            {
+              "batch": 42,
+              "activation": "tanh",
+              "fitness": 0.9363949145536523
+            },
+            {
+              "batch": 749,
+              "activation": "sigmoid",
+              "fitness": 0.8688433146472704
+            },
+            {
+              "batch": 130,
+              "activation": "tanh",
+              "fitness": 0.9350559363783129
+            },
+            {
+              "batch": 1024,
+              "activation": "relu",
+              "fitness": 0.9240887706426358
+            },
+            {
+              "batch": 1024,
+              "activation": "tanh",
+              "fitness": 0.8888458152943496
+            },
+            {
+              "batch": 16,
+              "activation": "sigmoid",
+              "fitness": 0.9414803824943666
+            },
+            {
+              "batch": 41,
+              "activation": "sigmoid",
+              "fitness": 0.9349428592256752
+            },
+            {
+              "batch": 16,
+              "activation": "tanh",
+              "fitness": 0.9407806045182528
+            },
+            {
+              "batch": 48,
+              "activation": "relu",
+              "fitness": 0.9421820163848522
+            },
+            {
+              "batch": 302,
+              "activation": "relu",
+              "fitness": 0.9360421446698192
+            },
+            {
+              "batch": 23,
+              "activation": "sigmoid",
+              "fitness": 0.9393448533077796
+            },
+            {
+              "batch": 32,
+              "activation": "relu",
+              "fitness": 0.9413993611172768
+            },
+            {
+              "batch": 71,
+              "activation": "relu",
+              "fitness": 0.9395666083431473
+            },
+            {
+              "batch": 16,
+              "activation": "relu",
+              "fitness": 0.9389451428038333
+            },
+            {
+              "batch": 23,
+              "activation": "tanh",
+              "fitness": 0.9431693798940193
+            }
+          ],
+          "winner": {
+            "batch": 23,
+            "activation": "tanh",
+            "fitness": 0.9431693798940193
+          }
+        },
+        "random": {
+          "trials": [
+            {
+              "batch": 318,
+              "activation": "sigmoid",
+              "fitness": 0.883859447794711
+            },
+            {
+              "batch": 21,
+              "activation": "relu",
+              "fitness": 0.9402616067025275
+            },
+            {
+              "batch": 114,
+              "activation": "relu",
+              "fitness": 0.9395688110266462
+            },
+            {
+              "batch": 42,
+              "activation": "tanh",
+              "fitness": 0.9363949145536523
+            },
+            {
+              "batch": 749,
+              "activation": "sigmoid",
+              "fitness": 0.8688433146472704
+            },
+            {
+              "batch": 130,
+              "activation": "tanh",
+              "fitness": 0.9350559363783129
+            },
+            {
+              "batch": 230,
+              "activation": "relu",
+              "fitness": 0.9408643243914303
+            },
+            {
+              "batch": 158,
+              "activation": "tanh",
+              "fitness": 0.9387853949372451
+            },
+            {
+              "batch": 449,
+              "activation": "tanh",
+              "fitness": 0.9284921529993098
+            },
+            {
+              "batch": 17,
+              "activation": "tanh",
+              "fitness": 0.9403194454136383
+            },
+            {
+              "batch": 174,
+              "activation": "tanh",
+              "fitness": 0.9328988266044604
+            },
+            {
+              "batch": 20,
+              "activation": "sigmoid",
+              "fitness": 0.9398545668381658
+            },
+            {
+              "batch": 41,
+              "activation": "tanh",
+              "fitness": 0.936748665309463
+            },
+            {
+              "batch": 20,
+              "activation": "relu",
+              "fitness": 0.9430192696608286
+            },
+            {
+              "batch": 36,
+              "activation": "relu",
+              "fitness": 0.9400474566485574
+            },
+            {
+              "batch": 455,
+              "activation": "tanh",
+              "fitness": 0.9223142673820919
+            },
+            {
+              "batch": 110,
+              "activation": "relu",
+              "fitness": 0.940266700520969
+            },
+            {
+              "batch": 113,
+              "activation": "tanh",
+              "fitness": 0.9380361211763285
+            }
+          ],
+          "winner": {
+            "batch": 20,
+            "activation": "relu",
+            "fitness": 0.9430192696608286
+          }
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "methods": {
+        "ga": {
+          "trials": [
+            {
+              "batch": 16,
+              "activation": "tanh",
+              "fitness": 0.9407806045182528
+            },
+            {
+              "batch": 1024,
+              "activation": "relu",
+              "fitness": 0.9240887706426358
+            },
+            {
+              "batch": 853,
+              "activation": "relu",
+              "fitness": 0.921097519773519
+            },
+            {
+              "batch": 824,
+              "activation": "relu",
+              "fitness": 0.9155432683163646
+            },
+            {
+              "batch": 20,
+              "activation": "sigmoid",
+              "fitness": 0.9398545668381658
+            },
+            {
+              "batch": 23,
+              "activation": "sigmoid",
+              "fitness": 0.9393448533077796
+            },
+            {
+              "batch": 517,
+              "activation": "tanh",
+              "fitness": 0.9222925480815028
+            },
+            {
+              "batch": 342,
+              "activation": "sigmoid",
+              "fitness": 0.886108426526334
+            },
+            {
+              "batch": 20,
+              "activation": "relu",
+              "fitness": 0.9430192696608286
+            },
+            {
+              "batch": 853,
+              "activation": "sigmoid",
+              "fitness": 0.8508349004904096
+            },
+            {
+              "batch": 43,
+              "activation": "sigmoid",
+              "fitness": 0.932611129061282
+            },
+            {
+              "batch": 342,
+              "activation": "tanh",
+              "fitness": 0.9295981628592728
+            },
+            {
+              "batch": 853,
+              "activation": "tanh",
+              "fitness": 0.8925061406688519
+            },
+            {
+              "batch": 50,
+              "activation": "sigmoid",
+              "fitness": 0.9343157888979782
+            },
+            {
+              "batch": 558,
+              "activation": "sigmoid",
+              "fitness": 0.853906591008917
+            },
+            {
+              "batch": 810,
+              "activation": "sigmoid",
+              "fitness": 0.8512902543363066
+            },
+            {
+              "batch": 810,
+              "activation": "relu",
+              "fitness": 0.9161575787837123
+            },
+            {
+              "batch": 18,
+              "activation": "sigmoid",
+              "fitness": 0.9450422314850835
+            }
+          ],
+          "winner": {
+            "batch": 18,
+            "activation": "sigmoid",
+            "fitness": 0.9450422314850835
+          }
+        },
+        "bo": {
+          "trials": [
+            {
+              "batch": 136,
+              "activation": "sigmoid",
+              "fitness": 0.9317798277105954
+            },
+            {
+              "batch": 776,
+              "activation": "relu",
+              "fitness": 0.9140728196638308
+            },
+            {
+              "batch": 106,
+              "activation": "tanh",
+              "fitness": 0.9374207603564837
+            },
+            {
+              "batch": 292,
+              "activation": "sigmoid",
+              "fitness": 0.8870072281556185
+            },
+            {
+              "batch": 17,
+              "activation": "tanh",
+              "fitness": 0.9403194454136383
+            },
+            {
+              "batch": 39,
+              "activation": "relu",
+              "fitness": 0.9419897740879423
+            },
+            {
+              "batch": 27,
+              "activation": "sigmoid",
+              "fitness": 0.9374075216548248
+            },
+            {
+              "batch": 1024,
+              "activation": "tanh",
+              "fitness": 0.8888458152943496
+            },
+            {
+              "batch": 16,
+              "activation": "relu",
+              "fitness": 0.9389451428038333
+            },
+            {
+              "batch": 62,
+              "activation": "sigmoid",
+              "fitness": 0.9354181704759681
+            },
+            {
+              "batch": 42,
+              "activation": "tanh",
+              "fitness": 0.9363949145536523
+            },
+            {
+              "batch": 114,
+              "activation": "relu",
+              "fitness": 0.9395688110266462
+            },
+            {
+              "batch": 16,
+              "activation": "sigmoid",
+              "fitness": 0.9414803824943666
+            },
+            {
+              "batch": 66,
+              "activation": "relu",
+              "fitness": 0.9402537652496106
+            },
+            {
+              "batch": 26,
+              "activation": "relu",
+              "fitness": 0.9412892299717681
+            },
+            {
+              "batch": 199,
+              "activation": "relu",
+              "fitness": 0.9382169728018892
+            },
+            {
+              "batch": 33,
+              "activation": "relu",
+              "fitness": 0.9420234426917746
+            },
+            {
+              "batch": 36,
+              "activation": "relu",
+              "fitness": 0.9400474566485574
+            }
+          ],
+          "winner": {
+            "batch": 33,
+            "activation": "relu",
+            "fitness": 0.9420234426917746
+          }
+        },
+        "random": {
+          "trials": [
+            {
+              "batch": 136,
+              "activation": "sigmoid",
+              "fitness": 0.9317798277105954
+            },
+            {
+              "batch": 776,
+              "activation": "relu",
+              "fitness": 0.9140728196638308
+            },
+            {
+              "batch": 106,
+              "activation": "tanh",
+              "fitness": 0.9374207603564837
+            },
+            {
+              "batch": 292,
+              "activation": "sigmoid",
+              "fitness": 0.8870072281556185
+            },
+            {
+              "batch": 17,
+              "activation": "tanh",
+              "fitness": 0.9403194454136383
+            },
+            {
+              "batch": 39,
+              "activation": "relu",
+              "fitness": 0.9419897740879423
+            },
+            {
+              "batch": 266,
+              "activation": "sigmoid",
+              "fitness": 0.9195542273420119
+            },
+            {
+              "batch": 33,
+              "activation": "sigmoid",
+              "fitness": 0.9360711666012691
+            },
+            {
+              "batch": 477,
+              "activation": "tanh",
+              "fitness": 0.928528339612194
+            },
+            {
+              "batch": 25,
+              "activation": "sigmoid",
+              "fitness": 0.9375184349138941
+            },
+            {
+              "batch": 437,
+              "activation": "tanh",
+              "fitness": 0.929042633967369
+            },
+            {
+              "batch": 18,
+              "activation": "relu",
+              "fitness": 0.9428251470288416
+            },
+            {
+              "batch": 147,
+              "activation": "sigmoid",
+              "fitness": 0.9322537379384276
+            },
+            {
+              "batch": 61,
+              "activation": "relu",
+              "fitness": 0.9429350179475773
+            },
+            {
+              "batch": 491,
+              "activation": "relu",
+              "fitness": 0.9359496330932695
+            },
+            {
+              "batch": 346,
+              "activation": "relu",
+              "fitness": 0.9188680740754629
+            },
+            {
+              "batch": 38,
+              "activation": "tanh",
+              "fitness": 0.9376038994754019
+            },
+            {
+              "batch": 135,
+              "activation": "sigmoid",
+              "fitness": 0.9221932402571408
+            }
+          ],
+          "winner": {
+            "batch": 61,
+            "activation": "relu",
+            "fitness": 0.9429350179475773
+          }
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "methods": {
+        "ga": {
+          "trials": [
+            {
+              "batch": 16,
+              "activation": "sigmoid",
+              "fitness": 0.9414803824943666
+            },
+            {
+              "batch": 1024,
+              "activation": "tanh",
+              "fitness": 0.8888458152943496
+            },
+            {
+              "batch": 43,
+              "activation": "sigmoid",
+              "fitness": 0.932611129061282
+            },
+            {
+              "batch": 154,
+              "activation": "sigmoid",
+              "fitness": 0.9162269694437036
+            },
+            {
+              "batch": 75,
+              "activation": "tanh",
+              "fitness": 0.94045651275941
+            },
+            {
+              "batch": 197,
+              "activation": "relu",
+              "fitness": 0.9402534858735658
+            },
+            {
+              "batch": 216,
+              "activation": "relu",
+              "fitness": 0.9388144737838295
+            },
+            {
+              "batch": 21,
+              "activation": "relu",
+              "fitness": 0.9402616067025275
+            },
+            {
+              "batch": 56,
+              "activation": "tanh",
+              "fitness": 0.9387735390077345
+            },
+            {
+              "batch": 1024,
+              "activation": "sigmoid",
+              "fitness": 0.85238873400196
+            },
+            {
+              "batch": 75,
+              "activation": "relu",
+              "fitness": 0.9417876474052076
+            },
+            {
+              "batch": 1024,
+              "activation": "relu",
+              "fitness": 0.9240887706426358
+            },
+            {
+              "batch": 75,
+              "activation": "sigmoid",
+              "fitness": 0.9343480336799154
+            },
+            {
+              "batch": 17,
+              "activation": "relu",
+              "fitness": 0.9435769341269982
+            },
+            {
+              "batch": 17,
+              "activation": "sigmoid",
+              "fitness": 0.9437675102503457
+            },
+            {
+              "batch": 22,
+              "activation": "relu",
+              "fitness": 0.9416782740195545
+            },
+            {
+              "batch": 17,
+              "activation": "tanh",
+              "fitness": 0.9403194454136383
+            },
+            {
+              "batch": 21,
+              "activation": "tanh",
+              "fitness": 0.9404936264868855
+            }
+          ],
+          "winner": {
+            "batch": 17,
+            "activation": "sigmoid",
+            "fitness": 0.9437675102503457
+          }
+        },
+        "bo": {
+          "trials": [
+            {
+              "batch": 96,
+              "activation": "sigmoid",
+              "fitness": 0.9343776919239817
+            },
+            {
+              "batch": 547,
+              "activation": "tanh",
+              "fitness": 0.9279684982593027
+            },
+            {
+              "batch": 346,
+              "activation": "tanh",
+              "fitness": 0.9221789042393127
+            },
+            {
+              "batch": 45,
+              "activation": "sigmoid",
+              "fitness": 0.9338074947932491
+            },
+            {
+              "batch": 143,
+              "activation": "relu",
+              "fitness": 0.9402151703614345
+            },
+            {
+              "batch": 27,
+              "activation": "relu",
+              "fitness": 0.937561682886616
+            },
+            {
+              "batch": 842,
+              "activation": "relu",
+              "fitness": 0.9195733164643031
+            },
+            {
+              "batch": 71,
+              "activation": "relu",
+              "fitness": 0.9395666083431473
+            },
+            {
+              "batch": 1024,
+              "activation": "sigmoid",
+              "fitness": 0.85238873400196
+            },
+            {
+              "batch": 16,
+              "activation": "tanh",
+              "fitness": 0.9407806045182528
+            },
+            {
+              "batch": 45,
+              "activation": "tanh",
+              "fitness": 0.9372694671163917
+            },
+            {
+              "batch": 16,
+              "activation": "sigmoid",
+              "fitness": 0.9414803824943666
+            },
+            {
+              "batch": 16,
+              "activation": "relu",
+              "fitness": 0.9389451428038333
+            },
+            {
+              "batch": 1024,
+              "activation": "tanh",
+              "fitness": 0.8888458152943496
+            },
+            {
+              "batch": 26,
+              "activation": "tanh",
+              "fitness": 0.9399438986204869
+            },
+            {
+              "batch": 270,
+              "activation": "relu",
+              "fitness": 0.9370618118234855
+            },
+            {
+              "batch": 21,
+              "activation": "sigmoid",
+              "fitness": 0.9388491175701723
+            },
+            {
+              "batch": 102,
+              "activation": "relu",
+              "fitness": 0.9410894720333948
+            }
+          ],
+          "winner": {
+            "batch": 16,
+            "activation": "sigmoid",
+            "fitness": 0.9414803824943666
+          }
+        },
+        "random": {
+          "trials": [
+            {
+              "batch": 96,
+              "activation": "sigmoid",
+              "fitness": 0.9343776919239817
+            },
+            {
+              "batch": 547,
+              "activation": "tanh",
+              "fitness": 0.9279684982593027
+            },
+            {
+              "batch": 346,
+              "activation": "tanh",
+              "fitness": 0.9221789042393127
+            },
+            {
+              "batch": 45,
+              "activation": "sigmoid",
+              "fitness": 0.9338074947932491
+            },
+            {
+              "batch": 143,
+              "activation": "relu",
+              "fitness": 0.9402151703614345
+            },
+            {
+              "batch": 27,
+              "activation": "relu",
+              "fitness": 0.937561682886616
+            },
+            {
+              "batch": 152,
+              "activation": "tanh",
+              "fitness": 0.9370249559567393
+            },
+            {
+              "batch": 77,
+              "activation": "tanh",
+              "fitness": 0.9376829809888371
+            },
+            {
+              "batch": 55,
+              "activation": "relu",
+              "fitness": 0.9425268751424476
+            },
+            {
+              "batch": 170,
+              "activation": "tanh",
+              "fitness": 0.9323837351523052
+            },
+            {
+              "batch": 307,
+              "activation": "sigmoid",
+              "fitness": 0.9190177811066796
+            },
+            {
+              "batch": 371,
+              "activation": "tanh",
+              "fitness": 0.9301266753637378
+            },
+            {
+              "batch": 130,
+              "activation": "tanh",
+              "fitness": 0.9350559363783129
+            },
+            {
+              "batch": 236,
+              "activation": "tanh",
+              "fitness": 0.9311795127885117
+            },
+            {
+              "batch": 235,
+              "activation": "tanh",
+              "fitness": 0.9311251329141632
+            },
+            {
+              "batch": 51,
+              "activation": "tanh",
+              "fitness": 0.9363538284784937
+            },
+            {
+              "batch": 21,
+              "activation": "sigmoid",
+              "fitness": 0.9388491175701723
+            },
+            {
+              "batch": 55,
+              "activation": "tanh",
+              "fitness": 0.9384370649579274
+            }
+          ],
+          "winner": {
+            "batch": 55,
+            "activation": "relu",
+            "fitness": 0.9425268751424476
+          }
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "methods": {
+        "ga": {
+          "trials": [
+            {
+              "batch": 16,
+              "activation": "relu",
+              "fitness": 0.9389451428038333
+            },
+            {
+              "batch": 1024,
+              "activation": "tanh",
+              "fitness": 0.8888458152943496
+            },
+            {
+              "batch": 43,
+              "activation": "sigmoid",
+              "fitness": 0.932611129061282
+            },
+            {
+              "batch": 25,
+              "activation": "tanh",
+              "fitness": 0.9430934732166338
+            },
+            {
+              "batch": 83,
+              "activation": "sigmoid",
+              "fitness": 0.9331976170718697
+            },
+            {
+              "batch": 30,
+              "activation": "relu",
+              "fitness": 0.9407168222569562
+            },
+            {
+              "batch": 21,
+              "activation": "relu",
+              "fitness": 0.9402616067025275
+            },
+            {
+              "batch": 85,
+              "activation": "sigmoid",
+              "fitness": 0.9327197790323852
+            },
+            {
+              "batch": 21,
+              "activation": "sigmoid",
+              "fitness": 0.9388491175701723
+            },
+            {
+              "batch": 43,
+              "activation": "tanh",
+              "fitness": 0.941669411574035
+            },
+            {
+              "batch": 1024,
+              "activation": "sigmoid",
+              "fitness": 0.85238873400196
+            },
+            {
+              "batch": 85,
+              "activation": "relu",
+              "fitness": 0.9406617525837475
+            },
+            {
+              "batch": 1024,
+              "activation": "relu",
+              "fitness": 0.9240887706426358
+            },
+            {
+              "batch": 224,
+              "activation": "sigmoid",
+              "fitness": 0.9216838383595564
+            },
+            {
+              "batch": 54,
+              "activation": "sigmoid",
+              "fitness": 0.9348081214930712
+            },
+            {
+              "batch": 224,
+              "activation": "tanh",
+              "fitness": 0.9305623707256713
+            },
+            {
+              "batch": 659,
+              "activation": "tanh",
+              "fitness": 0.89264399834203
+            },
+            {
+              "batch": 54,
+              "activation": "tanh",
+              "fitness": 0.9383385298086843
+            }
+          ],
+          "winner": {
+            "batch": 43,
+            "activation": "tanh",
+            "fitness": 0.941669411574035
+          }
+        },
+        "bo": {
+          "trials": [
+            {
+              "batch": 49,
+              "activation": "relu",
+              "fitness": 0.9432505145422196
+            },
+            {
+              "batch": 83,
+              "activation": "relu",
+              "fitness": 0.9422644244473348
+            },
+            {
+              "batch": 28,
+              "activation": "sigmoid",
+              "fitness": 0.9370675477198376
+            },
+            {
+              "batch": 578,
+              "activation": "tanh",
+              "fitness": 0.920159357058864
+            },
+            {
+              "batch": 468,
+              "activation": "sigmoid",
+              "fitness": 0.8727712446307077
+            },
+            {
+              "batch": 187,
+              "activation": "tanh",
+              "fitness": 0.9307375925123618
+            },
+            {
+              "batch": 16,
+              "activation": "tanh",
+              "fitness": 0.9407806045182528
+            },
+            {
+              "batch": 1024,
+              "activation": "relu",
+              "fitness": 0.9240887706426358
+            },
+            {
+              "batch": 16,
+              "activation": "relu",
+              "fitness": 0.9389451428038333
+            },
+            {
+              "batch": 47,
+              "activation": "tanh",
+              "fitness": 0.9374577649350249
+            },
+            {
+              "batch": 16,
+              "activation": "sigmoid",
+              "fitness": 0.9414803824943666
+            },
+            {
+              "batch": 238,
+              "activation": "relu",
+              "fitness": 0.9360033928200489
+            },
+            {
+              "batch": 29,
+              "activation": "relu",
+              "fitness": 0.9392998409473592
+            },
+            {
+              "batch": 25,
+              "activation": "tanh",
+              "fitness": 0.9430934732166338
+            },
+            {
+              "batch": 62,
+              "activation": "relu",
+              "fitness": 0.9418616441619218
+            },
+            {
+              "batch": 129,
+              "activation": "relu",
+              "fitness": 0.9424654910805985
+            },
+            {
+              "batch": 43,
+              "activation": "relu",
+              "fitness": 0.9403506519520259
+            },
+            {
+              "batch": 105,
+              "activation": "relu",
+              "fitness": 0.9406161067420724
+            }
+          ],
+          "winner": {
+            "batch": 49,
+            "activation": "relu",
+            "fitness": 0.9432505145422196
+          }
+        },
+        "random": {
+          "trials": [
+            {
+              "batch": 49,
+              "activation": "relu",
+              "fitness": 0.9432505145422196
+            },
+            {
+              "batch": 83,
+              "activation": "relu",
+              "fitness": 0.9422644244473348
+            },
+            {
+              "batch": 28,
+              "activation": "sigmoid",
+              "fitness": 0.9370675477198376
+            },
+            {
+              "batch": 578,
+              "activation": "tanh",
+              "fitness": 0.920159357058864
+            },
+            {
+              "batch": 468,
+              "activation": "sigmoid",
+              "fitness": 0.8727712446307077
+            },
+            {
+              "batch": 187,
+              "activation": "tanh",
+              "fitness": 0.9307375925123618
+            },
+            {
+              "batch": 474,
+              "activation": "tanh",
+              "fitness": 0.9052169450038727
+            },
+            {
+              "batch": 538,
+              "activation": "sigmoid",
+              "fitness": 0.8574874726808496
+            },
+            {
+              "batch": 61,
+              "activation": "sigmoid",
+              "fitness": 0.9343628481231757
+            },
+            {
+              "batch": 397,
+              "activation": "sigmoid",
+              "fitness": 0.8830303550829068
+            },
+            {
+              "batch": 636,
+              "activation": "tanh",
+              "fitness": 0.9226638729363149
+            },
+            {
+              "batch": 35,
+              "activation": "sigmoid",
+              "fitness": 0.936536253379197
+            },
+            {
+              "batch": 225,
+              "activation": "relu",
+              "fitness": 0.9370608645952891
+            },
+            {
+              "batch": 98,
+              "activation": "tanh",
+              "fitness": 0.9387406214367637
+            },
+            {
+              "batch": 115,
+              "activation": "tanh",
+              "fitness": 0.9361196133603068
+            },
+            {
+              "batch": 521,
+              "activation": "relu",
+              "fitness": 0.9304331784373637
+            },
+            {
+              "batch": 83,
+              "activation": "tanh",
+              "fitness": 0.9402691833202536
+            },
+            {
+              "batch": 645,
+              "activation": "sigmoid",
+              "fitness": 0.8523544277591233
+            }
+          ],
+          "winner": {
+            "batch": 49,
+            "activation": "relu",
+            "fitness": 0.9432505145422196
+          }
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "methods": {
+        "ga": {
+          "trials": [
+            {
+              "batch": 16,
+              "activation": "sigmoid",
+              "fitness": 0.9414803824943666
+            },
+            {
+              "batch": 1024,
+              "activation": "tanh",
+              "fitness": 0.8888458152943496
+            },
+            {
+              "batch": 213,
+              "activation": "tanh",
+              "fitness": 0.9295552152494222
+            },
+            {
+              "batch": 350,
+              "activation": "sigmoid",
+              "fitness": 0.8844699373472258
+            },
+            {
+              "batch": 437,
+              "activation": "sigmoid",
+              "fitness": 0.8912325027650889
+            },
+            {
+              "batch": 806,
+              "activation": "relu",
+              "fitness": 0.9149985445686772
+            },
+            {
+              "batch": 347,
+              "activation": "relu",
+              "fitness": 0.9354029242433342
+            },
+            {
+              "batch": 741,
+              "activation": "relu",
+              "fitness": 0.9198593359728523
+            },
+            {
+              "batch": 213,
+              "activation": "relu",
+              "fitness": 0.9380261596818315
+            },
+            {
+              "batch": 17,
+              "activation": "tanh",
+              "fitness": 0.9403194454136383
+            },
+            {
+              "batch": 38,
+              "activation": "relu",
+              "fitness": 0.9413862546327673
+            },
+            {
+              "batch": 806,
+              "activation": "tanh",
+              "fitness": 0.8927188019730288
+            },
+            {
+              "batch": 151,
+              "activation": "relu",
+              "fitness": 0.9395793591730264
+            },
+            {
+              "batch": 38,
+              "activation": "tanh",
+              "fitness": 0.9376038994754019
+            },
+            {
+              "batch": 17,
+              "activation": "relu",
+              "fitness": 0.9435769341269982
+            },
+            {
+              "batch": 151,
+              "activation": "tanh",
+              "fitness": 0.9388032789036209
+            },
+            {
+              "batch": 48,
+              "activation": "relu",
+              "fitness": 0.9421820163848522
+            },
+            {
+              "batch": 764,
+              "activation": "relu",
+              "fitness": 0.9241864506412407
+            }
+          ],
+          "winner": {
+            "batch": 17,
+            "activation": "relu",
+            "fitness": 0.9435769341269982
+          }
+        },
+        "bo": {
+          "trials": [
+            {
+              "batch": 33,
+              "activation": "tanh",
+              "fitness": 0.9376285111571298
+            },
+            {
+              "batch": 334,
+              "activation": "sigmoid",
+              "fitness": 0.9050456346006002
+            },
+            {
+              "batch": 85,
+              "activation": "sigmoid",
+              "fitness": 0.9327197790323852
+            },
+            {
+              "batch": 132,
+              "activation": "relu",
+              "fitness": 0.9392228429180364
+            },
+            {
+              "batch": 530,
+              "activation": "relu",
+              "fitness": 0.9252521070806916
+            },
+            {
+              "batch": 32,
+              "activation": "tanh",
+              "fitness": 0.938567254565046
+            },
+            {
+              "batch": 16,
+              "activation": "tanh",
+              "fitness": 0.9407806045182528
+            },
+            {
+              "batch": 16,
+              "activation": "sigmoid",
+              "fitness": 0.9414803824943666
+            },
+            {
+              "batch": 16,
+              "activation": "relu",
+              "fitness": 0.9389451428038333
+            },
+            {
+              "batch": 48,
+              "activation": "relu",
+              "fitness": 0.9421820163848522
+            },
+            {
+              "batch": 32,
+              "activation": "sigmoid",
+              "fitness": 0.9365294041873804
+            },
+            {
+              "batch": 1024,
+              "activation": "tanh",
+              "fitness": 0.8888458152943496
+            },
+            {
+              "batch": 75,
+              "activation": "relu",
+              "fitness": 0.9417876474052076
+            },
+            {
+              "batch": 22,
+              "activation": "tanh",
+              "fitness": 0.9399159006313045
+            },
+            {
+              "batch": 29,
+              "activation": "relu",
+              "fitness": 0.9392998409473592
+            },
+            {
+              "batch": 58,
+              "activation": "relu",
+              "fitness": 0.9396809432992619
+            },
+            {
+              "batch": 95,
+              "activation": "relu",
+              "fitness": 0.9422541378214973
+            },
+            {
+              "batch": 40,
+              "activation": "relu",
+              "fitness": 0.9407367442083949
+            }
+          ],
+          "winner": {
+            "batch": 95,
+            "activation": "relu",
+            "fitness": 0.9422541378214973
+          }
+        },
+        "random": {
+          "trials": [
+            {
+              "batch": 33,
+              "activation": "tanh",
+              "fitness": 0.9376285111571298
+            },
+            {
+              "batch": 334,
+              "activation": "sigmoid",
+              "fitness": 0.9050456346006002
+            },
+            {
+              "batch": 85,
+              "activation": "sigmoid",
+              "fitness": 0.9327197790323852
+            },
+            {
+              "batch": 132,
+              "activation": "relu",
+              "fitness": 0.9392228429180364
+            },
+            {
+              "batch": 530,
+              "activation": "relu",
+              "fitness": 0.9252521070806916
+            },
+            {
+              "batch": 32,
+              "activation": "tanh",
+              "fitness": 0.938567254565046
+            },
+            {
+              "batch": 283,
+              "activation": "tanh",
+              "fitness": 0.929475740763178
+            },
+            {
+              "batch": 30,
+              "activation": "relu",
+              "fitness": 0.9407168222569562
+            },
+            {
+              "batch": 451,
+              "activation": "tanh",
+              "fitness": 0.9279578761512097
+            },
+            {
+              "batch": 24,
+              "activation": "relu",
+              "fitness": 0.9429369179954149
+            },
+            {
+              "batch": 148,
+              "activation": "sigmoid",
+              "fitness": 0.9290682858540473
+            },
+            {
+              "batch": 689,
+              "activation": "sigmoid",
+              "fitness": 0.8611824081161756
+            },
+            {
+              "batch": 147,
+              "activation": "tanh",
+              "fitness": 0.9347473372563776
+            },
+            {
+              "batch": 91,
+              "activation": "tanh",
+              "fitness": 0.9387938161233403
+            },
+            {
+              "batch": 224,
+              "activation": "relu",
+              "fitness": 0.9371396189739786
+            },
+            {
+              "batch": 205,
+              "activation": "tanh",
+              "fitness": 0.9296567310878506
+            },
+            {
+              "batch": 44,
+              "activation": "relu",
+              "fitness": 0.938967377961947
+            },
+            {
+              "batch": 90,
+              "activation": "tanh",
+              "fitness": 0.9383105502840436
+            }
+          ],
+          "winner": {
+            "batch": 24,
+            "activation": "relu",
+            "fitness": 0.9429369179954149
+          }
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "methods": {
+        "ga": {
+          "trials": [
+            {
+              "batch": 16,
+              "activation": "relu",
+              "fitness": 0.9389451428038333
+            },
+            {
+              "batch": 1024,
+              "activation": "sigmoid",
+              "fitness": 0.85238873400196
+            },
+            {
+              "batch": 434,
+              "activation": "relu",
+              "fitness": 0.935258894229188
+            },
+            {
+              "batch": 488,
+              "activation": "sigmoid",
+              "fitness": 0.8683450135303692
+            },
+            {
+              "batch": 120,
+              "activation": "tanh",
+              "fitness": 0.937661758292044
+            },
+            {
+              "batch": 47,
+              "activation": "tanh",
+              "fitness": 0.9374577649350249
+            },
+            {
+              "batch": 252,
+              "activation": "sigmoid",
+              "fitness": 0.8964236560230298
+            },
+            {
+              "batch": 120,
+              "activation": "relu",
+              "fitness": 0.9413634302780354
+            },
+            {
+              "batch": 16,
+              "activation": "tanh",
+              "fitness": 0.9407806045182528
+            },
+            {
+              "batch": 1024,
+              "activation": "tanh",
+              "fitness": 0.8888458152943496
+            },
+            {
+              "batch": 371,
+              "activation": "tanh",
+              "fitness": 0.9301266753637378
+            },
+            {
+              "batch": 185,
+              "activation": "relu",
+              "fitness": 0.9377443297050553
+            },
+            {
+              "batch": 16,
+              "activation": "sigmoid",
+              "fitness": 0.9414803824943666
+            },
+            {
+              "batch": 371,
+              "activation": "relu",
+              "fitness": 0.9364658198342477
+            },
+            {
+              "batch": 26,
+              "activation": "relu",
+              "fitness": 0.9412892299717681
+            },
+            {
+              "batch": 513,
+              "activation": "relu",
+              "fitness": 0.933091783234264
+            },
+            {
+              "batch": 17,
+              "activation": "tanh",
+              "fitness": 0.9403194454136383
+            },
+            {
+              "batch": 26,
+              "activation": "tanh",
+              "fitness": 0.9399438986204869
+            }
+          ],
+          "winner": {
+            "batch": 26,
+            "activation": "relu",
+            "fitness": 0.9412892299717681
+          }
+        },
+        "bo": {
+          "trials": [
+            {
+              "batch": 99,
+              "activation": "tanh",
+              "fitness": 0.9386711805320631
+            },
+            {
+              "batch": 204,
+              "activation": "relu",
+              "fitness": 0.9367058659971589
+            },
+            {
+              "batch": 20,
+              "activation": "tanh",
+              "fitness": 0.9380989697140075
+            },
+            {
+              "batch": 820,
+              "activation": "sigmoid",
+              "fitness": 0.8519568431128516
+            },
+            {
+              "batch": 279,
+              "activation": "sigmoid",
+              "fitness": 0.8896486830262695
+            },
+            {
+              "batch": 33,
+              "activation": "relu",
+              "fitness": 0.9420234426917746
+            },
+            {
+              "batch": 1024,
+              "activation": "tanh",
+              "fitness": 0.8888458152943496
+            },
+            {
+              "batch": 16,
+              "activation": "sigmoid",
+              "fitness": 0.9414803824943666
+            },
+            {
+              "batch": 1024,
+              "activation": "relu",
+              "fitness": 0.9240887706426358
+            },
+            {
+              "batch": 46,
+              "activation": "sigmoid",
+              "fitness": 0.9345021578494206
+            },
+            {
+              "batch": 16,
+              "activation": "relu",
+              "fitness": 0.9389451428038333
+            },
+            {
+              "batch": 45,
+              "activation": "tanh",
+              "fitness": 0.9372694671163917
+            },
+            {
+              "batch": 81,
+              "activation": "relu",
+              "fitness": 0.9397304323824549
+            },
+            {
+              "batch": 25,
+              "activation": "sigmoid",
+              "fitness": 0.9375184349138941
+            },
+            {
+              "batch": 188,
+              "activation": "tanh",
+              "fitness": 0.9338750455904572
+            },
+            {
+              "batch": 49,
+              "activation": "relu",
+              "fitness": 0.9432505145422196
+            },
+            {
+              "batch": 401,
+              "activation": "relu",
+              "fitness": 0.9365293324133285
+            },
+            {
+              "batch": 42,
+              "activation": "relu",
+              "fitness": 0.9415796685632886
+            }
+          ],
+          "winner": {
+            "batch": 49,
+            "activation": "relu",
+            "fitness": 0.9432505145422196
+          }
+        },
+        "random": {
+          "trials": [
+            {
+              "batch": 99,
+              "activation": "tanh",
+              "fitness": 0.9386711805320631
+            },
+            {
+              "batch": 204,
+              "activation": "relu",
+              "fitness": 0.9367058659971589
+            },
+            {
+              "batch": 20,
+              "activation": "tanh",
+              "fitness": 0.9380989697140075
+            },
+            {
+              "batch": 820,
+              "activation": "sigmoid",
+              "fitness": 0.8519568431128516
+            },
+            {
+              "batch": 279,
+              "activation": "sigmoid",
+              "fitness": 0.8896486830262695
+            },
+            {
+              "batch": 33,
+              "activation": "relu",
+              "fitness": 0.9420234426917746
+            },
+            {
+              "batch": 153,
+              "activation": "sigmoid",
+              "fitness": 0.9313096730581654
+            },
+            {
+              "batch": 899,
+              "activation": "sigmoid",
+              "fitness": 0.852855330149511
+            },
+            {
+              "batch": 217,
+              "activation": "sigmoid",
+              "fitness": 0.9215172454381774
+            },
+            {
+              "batch": 182,
+              "activation": "relu",
+              "fitness": 0.9381673080734817
+            },
+            {
+              "batch": 230,
+              "activation": "sigmoid",
+              "fitness": 0.9050633922984053
+            },
+            {
+              "batch": 428,
+              "activation": "tanh",
+              "fitness": 0.9158858521922328
+            },
+            {
+              "batch": 419,
+              "activation": "tanh",
+              "fitness": 0.928029369371141
+            },
+            {
+              "batch": 16,
+              "activation": "relu",
+              "fitness": 0.9389451428038333
+            },
+            {
+              "batch": 104,
+              "activation": "tanh",
+              "fitness": 0.9367007667194928
+            },
+            {
+              "batch": 541,
+              "activation": "tanh",
+              "fitness": 0.9008202579622671
+            },
+            {
+              "batch": 101,
+              "activation": "sigmoid",
+              "fitness": 0.9312717257857352
+            },
+            {
+              "batch": 85,
+              "activation": "tanh",
+              "fitness": 0.9371197855385205
+            }
+          ],
+          "winner": {
+            "batch": 33,
+            "activation": "relu",
+            "fitness": 0.9420234426917746
+          }
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "methods": {
+        "ga": {
+          "trials": [
+            {
+              "batch": 16,
+              "activation": "relu",
+              "fitness": 0.9389451428038333
+            },
+            {
+              "batch": 1024,
+              "activation": "tanh",
+              "fitness": 0.8888458152943496
+            },
+            {
+              "batch": 62,
+              "activation": "tanh",
+              "fitness": 0.9389221427918477
+            },
+            {
+              "batch": 30,
+              "activation": "relu",
+              "fitness": 0.9407168222569562
+            },
+            {
+              "batch": 240,
+              "activation": "sigmoid",
+              "fitness": 0.904496264153446
+            },
+            {
+              "batch": 22,
+              "activation": "sigmoid",
+              "fitness": 0.9425158925674586
+            },
+            {
+              "batch": 149,
+              "activation": "sigmoid",
+              "fitness": 0.9253292107781368
+            },
+            {
+              "batch": 73,
+              "activation": "relu",
+              "fitness": 0.9406979739657263
+            },
+            {
+              "batch": 16,
+              "activation": "tanh",
+              "fitness": 0.9407806045182528
+            },
+            {
+              "batch": 1024,
+              "activation": "relu",
+              "fitness": 0.9240887706426358
+            },
+            {
+              "batch": 53,
+              "activation": "relu",
+              "fitness": 0.9423109620027509
+            },
+            {
+              "batch": 126,
+              "activation": "relu",
+              "fitness": 0.9392703511794158
+            },
+            {
+              "batch": 126,
+              "activation": "sigmoid",
+              "fitness": 0.9334121921009851
+            },
+            {
+              "batch": 240,
+              "activation": "relu",
+              "fitness": 0.9387401899243436
+            },
+            {
+              "batch": 53,
+              "activation": "tanh",
+              "fitness": 0.9383753583280839
+            },
+            {
+              "batch": 26,
+              "activation": "relu",
+              "fitness": 0.9412892299717681
+            },
+            {
+              "batch": 240,
+              "activation": "tanh",
+              "fitness": 0.9305354785422552
+            },
+            {
+              "batch": 385,
+              "activation": "relu",
+              "fitness": 0.9349714346730972
+            }
+          ],
+          "winner": {
+            "batch": 53,
+            "activation": "relu",
+            "fitness": 0.9423109620027509
+          }
+        },
+        "bo": {
+          "trials": [
+            {
+              "batch": 598,
+              "activation": "relu",
+              "fitness": 0.935443712271766
+            },
+            {
+              "batch": 79,
+              "activation": "sigmoid",
+              "fitness": 0.9338291397229398
+            },
+            {
+              "batch": 29,
+              "activation": "tanh",
+              "fitness": 0.9397496301354819
+            },
+            {
+              "batch": 257,
+              "activation": "tanh",
+              "fitness": 0.9295175852651049
+            },
+            {
+              "batch": 57,
+              "activation": "relu",
+              "fitness": 0.9413849983965215
+            },
+            {
+              "batch": 222,
+              "activation": "sigmoid",
+              "fitness": 0.9222000931667098
+            },
+            {
+              "batch": 16,
+              "activation": "sigmoid",
+              "fitness": 0.9414803824943666
+            },
+            {
+              "batch": 16,
+              "activation": "relu",
+              "fitness": 0.9389451428038333
+            },
+            {
+              "batch": 16,
+              "activation": "tanh",
+              "fitness": 0.9407806045182528
+            },
+            {
+              "batch": 139,
+              "activation": "relu",
+              "fitness": 0.93973066995115
+            },
+            {
+              "batch": 27,
+              "activation": "sigmoid",
+              "fitness": 0.9374075216548248
+            },
+            {
+              "batch": 35,
+              "activation": "relu",
+              "fitness": 0.9431565031618192
+            },
+            {
+              "batch": 30,
+              "activation": "relu",
+              "fitness": 0.9407168222569562
+            },
+            {
+              "batch": 42,
+              "activation": "relu",
+              "fitness": 0.9415796685632886
+            },
+            {
+              "batch": 85,
+              "activation": "relu",
+              "fitness": 0.9406617525837475
+            },
+            {
+              "batch": 36,
+              "activation": "relu",
+              "fitness": 0.9400474566485574
+            },
+            {
+              "batch": 48,
+              "activation": "relu",
+              "fitness": 0.9421820163848522
+            },
+            {
+              "batch": 33,
+              "activation": "relu",
+              "fitness": 0.9420234426917746
+            }
+          ],
+          "winner": {
+            "batch": 35,
+            "activation": "relu",
+            "fitness": 0.9431565031618192
+          }
+        },
+        "random": {
+          "trials": [
+            {
+              "batch": 598,
+              "activation": "relu",
+              "fitness": 0.935443712271766
+            },
+            {
+              "batch": 79,
+              "activation": "sigmoid",
+              "fitness": 0.9338291397229398
+            },
+            {
+              "batch": 29,
+              "activation": "tanh",
+              "fitness": 0.9397496301354819
+            },
+            {
+              "batch": 257,
+              "activation": "tanh",
+              "fitness": 0.9295175852651049
+            },
+            {
+              "batch": 57,
+              "activation": "relu",
+              "fitness": 0.9413849983965215
+            },
+            {
+              "batch": 222,
+              "activation": "sigmoid",
+              "fitness": 0.9222000931667098
+            },
+            {
+              "batch": 704,
+              "activation": "relu",
+              "fitness": 0.9215746304310903
+            },
+            {
+              "batch": 26,
+              "activation": "sigmoid",
+              "fitness": 0.9370345313140762
+            },
+            {
+              "batch": 430,
+              "activation": "relu",
+              "fitness": 0.9325620513958844
+            },
+            {
+              "batch": 57,
+              "activation": "sigmoid",
+              "fitness": 0.933279120219723
+            },
+            {
+              "batch": 20,
+              "activation": "sigmoid",
+              "fitness": 0.9398545668381658
+            },
+            {
+              "batch": 40,
+              "activation": "sigmoid",
+              "fitness": 0.9337866087872186
+            },
+            {
+              "batch": 155,
+              "activation": "tanh",
+              "fitness": 0.9334153830740404
+            },
+            {
+              "batch": 555,
+              "activation": "sigmoid",
+              "fitness": 0.8683595871305678
+            },
+            {
+              "batch": 272,
+              "activation": "sigmoid",
+              "fitness": 0.90669878987165
+            },
+            {
+              "batch": 44,
+              "activation": "tanh",
+              "fitness": 0.9351867989666616
+            },
+            {
+              "batch": 533,
+              "activation": "relu",
+              "fitness": 0.927304689404367
+            },
+            {
+              "batch": 24,
+              "activation": "relu",
+              "fitness": 0.9429369179954149
+            }
+          ],
+          "winner": {
+            "batch": 24,
+            "activation": "relu",
+            "fitness": 0.9429369179954149
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "weighted_roulette": {
+    "draws": 30000,
+    "expected": [
+      0.1,
+      0.2,
+      0.7
+    ],
+    "observed": [
+      0.09826666666666667,
+      0.20113333333333333,
+      0.7006
+    ]
+  },
+  "zero_roulette": {
+    "draws": 30000,
+    "expected": [
+      0.3333333333333333,
+      0.3333333333333333,
+      0.3333333333333333
+    ],
+    "observed": [
+      0.32966666666666666,
+      0.3364666666666667,
+      0.33386666666666664
+    ]
+  },
+  "activation_reversal": {
+    "mean_fitness_by_generation": {
+      "relu": [
+        0.3333333333333333,
+        0.5,
+        0.8333333333333334,
+        1.0
+      ],
+      "sigmoid": [
+        0.3333333333333333,
+        0.6666666666666666,
+        0.8333333333333334,
+        1.0
+      ],
+      "tanh": [
+        0.3333333333333333,
+        0.5,
+        0.6666666666666666,
+        1.0
+      ]
+    },
+    "boundary_crossover_children": [
+      [
+        16,
+        "tanh"
+      ],
+      [
+        1024,
+        "relu"
+      ]
+    ]
+  },
+  "hidden_optimum": {
+    "paired_seeds": 48,
+    "generations": 30,
+    "oracle": 1.0,
+    "mutation_rate": {
+      "0.0": {
+        "ever_found": 0,
+        "final_found": 0,
+        "mean_final_gap": 0.9,
+        "mean_fits": 8.729166666666666
+      },
+      "0.3": {
+        "ever_found": 23,
+        "final_found": 22,
+        "mean_final_gap": 0.4875,
+        "mean_fits": 22.041666666666668
+      }
+    }
+  }
+}

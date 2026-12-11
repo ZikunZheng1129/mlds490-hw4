@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+mlds_assignment4.pdf
+data/
+*.npy
+*.npz
+*.zip
+*.tmp
